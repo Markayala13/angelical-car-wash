@@ -55,7 +55,7 @@ function PageContent() {
         className="relative flex min-h-dvh items-center justify-center overflow-hidden"
       >
         <Image
-          src="/images/hero.png"
+          src="/images/hero.webp"
           alt="Mobile car detailing in progress"
           fill
           className="object-cover"
@@ -270,7 +270,7 @@ function PageContent() {
 
       {/* CTA Banner */}
       <section className="relative overflow-hidden border-y border-white/5">
-        <Image src="/images/hero.png" alt="" fill className="object-cover" aria-hidden="true" />
+        <Image src="/images/hero.webp" alt="" fill className="object-cover" aria-hidden="true" />
         <div className="pointer-events-none absolute inset-0 bg-black/70" />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#DC2626]/15 via-transparent to-[#DC2626]/15" />
         <motion.div {...fadeUp} className="relative mx-auto max-w-3xl px-6 py-24 text-center md:py-32">
@@ -359,7 +359,7 @@ function PageContent() {
       <footer className="border-t border-white/5 bg-[#0A0A0A] py-12">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between">
-            <Image src="/images/logo.png" alt="Lila's Carwash" width={120} height={36} className="h-8 w-auto opacity-60" />
+            <Image src="/images/logo.webp" alt="Lila's Carwash" width={120} height={36} className="h-8 w-auto opacity-60" />
             <nav className="flex flex-wrap justify-center gap-6">
               {[
                 { label: t.nav.home[lang], href: "#home" },

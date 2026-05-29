@@ -6,18 +6,22 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
 const images = [
-  { src: "/images/gallery/project-09.png", alt: "Tesla Model 3 detailed exterior", span: "col-span-2 row-span-2" },
-  { src: "/images/gallery/project-07.png", alt: "Sedan foam wash in progress", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-03.png", alt: "Fresh ceramic coating water beads closeup", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-05.png", alt: "Professional hand polishing car hood", span: "col-span-1 row-span-2" },
-  { src: "/images/gallery/project-01.png", alt: "Toyota Prius clean exterior after detailing", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-06.png", alt: "Clean interior dashboard and leather seats", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-11.png", alt: "Interior before and after deep clean", span: "col-span-2 row-span-1" },
-  { src: "/images/gallery/project-02.png", alt: "White Tesla front view freshly washed", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-10.png", alt: "Truck interior full detail", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-08.png", alt: "White van exterior mirror shine", span: "col-span-1 row-span-2" },
-  { src: "/images/gallery/project-04.png", alt: "Wheel and tire detail closeup", span: "col-span-1 row-span-1" },
-  { src: "/images/gallery/project-12.png", alt: "Dashboard before and after cleaning", span: "col-span-2 row-span-1" },
+  { src: "/images/gallery/project-01.png", alt: "Sedan covered in foam during exterior wash", span: "col-span-2 row-span-2" },
+  { src: "/images/gallery/project-07.png", alt: "Toyota Prius clean exterior after detailing", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-08.png", alt: "Fresh ceramic coating water beads closeup", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-03.png", alt: "White Tesla Model 3 freshly detailed", span: "col-span-1 row-span-2" },
+  { src: "/images/gallery/project-11.png", alt: "Sedan foam wash in progress with detailing van", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-10.png", alt: "Clean interior dashboard and leather seats", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-05.png", alt: "Back seat before and after deep clean", span: "col-span-2 row-span-1" },
+  { src: "/images/gallery/project-13.png", alt: "Blue BMW front view detailed", span: "col-span-1 row-span-2" },
+  { src: "/images/gallery/project-04.png", alt: "Truck interior full leather detail", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-09.png", alt: "Wheel and tire detail with foam", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-06.png", alt: "Dashboard before and after cleaning", span: "col-span-2 row-span-1" },
+  { src: "/images/gallery/project-02.png", alt: "White van exterior mirror shine", span: "col-span-1 row-span-2" },
+  { src: "/images/gallery/project-14.png", alt: "Red SUV rear view freshly polished", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-12.png", alt: "Dark green BMW side profile detailed", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-15.png", alt: "Ford F-150 engine bay clean detail", span: "col-span-1 row-span-1" },
+  { src: "/images/gallery/project-16.png", alt: "Camaro engine bay detailed and clean", span: "col-span-1 row-span-1" },
 ];
 
 export function ProjectGallery() {
